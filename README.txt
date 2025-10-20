@@ -1,0 +1,1 @@
+DnD Journal Flipbook v2 - pages 1..42. Edit pages.json to update content.
